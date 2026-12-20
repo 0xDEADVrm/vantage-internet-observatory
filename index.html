@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vantage — Internet Observatory</title>
+  <meta name="description" content="Vantage is an open-source, interactive Internet observatory: traffic, AI & bot activity, outages, attacks, protocol adoption and routing anomalies.">
+  <meta name="theme-color" content="#0a0d14">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script>document.documentElement.dataset.theme = localStorage.getItem('vantage-theme') || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');</script>
+</head>
+<body>
+  <div id="app"></div>
+  <noscript>Vantage needs JavaScript to render its interactive charts.</noscript>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
